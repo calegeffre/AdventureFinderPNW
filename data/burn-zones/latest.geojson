@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-07T15:18:58.771Z",
+  "generated_at": "2026-12-08T15:18:46.213Z",
   "source": "github-actions-placeholder",
   "notes": "Replace this placeholder generator with real scene fetch + OlmoEarth inference.",
   "features": [
@@ -11,7 +11,7 @@
         "name": "Sample burn zone near Leavenworth",
         "severity": "moderate",
         "score": 0.81,
-        "observed_at": "2026-12-07T15:18:58.771Z"
+        "observed_at": "2026-12-08T15:18:46.213Z"
       },
       "geometry": {
         "type": "Polygon",
